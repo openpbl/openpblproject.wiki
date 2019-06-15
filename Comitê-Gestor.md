@@ -1,3 +1,4 @@
+# COMITÊ GESTOR <BR>
 **O QUE FAZ**<BR>
 O COMITÊ GESTOR do PROJETO OPEN-PBL é responsável por estabelecer as diretrizes estratégicas de atuação dos demais comitês para atingir os objetivos do projeto.
 
