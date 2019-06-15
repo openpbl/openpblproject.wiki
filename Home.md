@@ -4,7 +4,7 @@
 O PROJETO OPEN-PBL reúne as ações relacionadas à pesquisa e desenvolvimento de um “software de código aberto” (OSS) especializado na gestão da “aprendizagem baseada em problemas” (PBL).<br> 
 <br>
 **QUEM PARTICIPA**<br>
-Motivados pela causa de disponibilizar à comunidade acadêmica o melhor LMS possível para aprendizagem ativa, diversos profissionais da área da educação e ciências da computação participam do PROJETO OPEN-PBL sem qualquer contrapartida financeira.<br>
+Diversos profissionais da área da educação e ciências da computação participam do PROJETO OPEN-PBL de forma voluntária e sem qualquer contrapartida financeira.<br>
 <br>
 **COMO ATUAM**<br> 
 As ações do PROJETO OPEN-PBL são executadas por profissionais organizados em três comitês:<br>
